@@ -70,7 +70,7 @@ def process_order(request):
         full_name = user_shipping.get('shipping_fullname')
         email = user_shipping.get('shipping_email')
         
-        full_address = f'{user_shipping['shipping_address1']}\n{user_shipping['shipping_address2']}\n{user_shipping['shipping_city']}\n{user_shipping['shipping_state']}\n{user_shipping['shipping_zipcode']}\n{user_shipping['shipping_country']}'
+        full_address = f"{user_shipping['shipping_address1']}\n{user_shipping['shipping_address2']}\n{user_shipping['shipping_city']}\n{user_shipping['shipping_state']}\n{user_shipping['shipping_zipcode']}\n{user_shipping['shipping_country']}"
       
         if request.user.is_authenticated:
             user = request.user
